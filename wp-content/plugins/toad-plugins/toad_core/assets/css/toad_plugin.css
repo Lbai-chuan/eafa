@@ -1,0 +1,27 @@
+[class*="post-type-toad_projects"] .column-thumbnail,
+[class*="post-type-toad_videos"] .column-thumbnail {
+    width: 8%;
+    padding: 15px;
+}
+
+[class*="post-type-toad_projects"] #the-list .thumbnail-style,
+[class*="post-type-toad_videos"] #the-list .thumbnail-style {
+    width: 100%;
+    padding-top: 100%;
+    background-position: center;
+    background-size: cover
+}
+
+.widefat td.id.column-id,
+.widefat thead tr th.manage-column.column-id {
+    width: 60px;
+}
+
+.widefat td.id.column-title,
+.widefat thead tr th.manage-column.column-title {
+    width: 214px;
+}
+
+table.media .column-title .media-icon img {
+    width: 60px;
+}

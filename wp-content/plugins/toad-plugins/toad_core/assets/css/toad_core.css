@@ -1,0 +1,586 @@
+/*Ã¯Â¼Â
+*Author: Ashuwp
+*Author url: http://www.ashuwp.com
+*Version: 6.0
+*/
+
+*,
+*:before,
+*:after {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+.clearfix:before,
+.clearfix:after {
+  content: " ";
+  display: table;
+}
+
+.clearfix:after {
+  clear: both;
+}
+
+.clearfix {
+  *zoom: 1;
+}
+
+.wrap .page_title {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.toad_field {
+  width: 100%;
+  position: relative;
+  margin-top: 40px;
+  min-height: 20px;
+  float: left;
+}
+
+.toad_field:nth-child(odd) {
+  background-color: #f5f5f5;
+  padding: 20px 10px;
+}
+
+.toad_field:nth-child(even) {
+
+  padding: 20px 10px;
+}
+
+.toad_field .show-warning {
+  font-weight: 700;
+  color: #ab2b2b;
+  width: 100%;
+  text-align: center;
+}
+
+.toad_field .toad_field_label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  width: 200px;
+  float: left;
+}
+
+.toad_field .toad_field_area {
+  padding-left: 200px;
+}
+
+.toad_field .toad_field_area .field_group {
+  background: #ededed;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.toad_field .toad_field_area .multiple_item {
+  margin: 0 0 10px 0;
+}
+
+.toad_field.toad_group_field .field_group .toad_field .toad_field_label {
+  font-size: 12px;
+}
+
+.toad_field.toad_group_field .toad_field_area .toad_field_area {
+  width: 100%;
+  padding: 0 20px 0 0;
+  float: left;
+}
+
+.toad_field.toad_group_field .field_group .toad_field {
+  float: left;
+  margin-top: 0px;
+}
+
+.toad_field .toad_field_area .button-primary {
+  margin-right: 15px;
+}
+
+.toad_field a.wp-color-result {
+  -webkit-box-sizing: content-box;
+  -moz-box-sizing: content-box;
+  box-sizing: content-box;
+}
+
+.taxonomy_add_page .toad_field .toad_field_label,
+#side-sortables .toad_field .toad_field_label {
+  position: relative;
+  top: auto;
+  left: auto;
+}
+
+.taxonomy_add_page .toad_field .toad_field_area,
+#side-sortables .toad_field .toad_field_area {
+  padding-left: 0px;
+  float: left;
+  width: 100%;
+}
+
+.toad_field img {
+  max-width: 100%;
+  height: auto;
+}
+
+.toad_field .toad_field_area p {
+  margin: 10px;
+  color: #496cbd;
+  font-style: oblique;
+}
+
+.toad_field .toad_field_area label {
+  margin-right: 15px;
+}
+
+.toad_field input.toad_field_input,
+.toad_field textarea.toad_field_textarea {
+  width: 100%;
+  max-width: 600px;
+  border: 1px solid #efefef;
+  min-height: 40px;
+
+
+
+}
+
+.multiple_wrap {
+  width: 100%;
+
+}
+
+.multiple_item {
+  width: 100%;
+  padding-right: 70px;
+  position: relative;
+  max-width: 500px;
+}
+
+.multiple_item.multiple_item_has_gallery {
+  max-width: 100%;
+}
+
+.multiple_item.multiple_gallery_item {
+  max-width: 100%;
+}
+
+.multiple_item a.delete_item {
+  position: absolute;
+  right: 0;
+  bottom: 20px;
+  display: block;
+  width: 60px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.4em;
+  padding: 3px 0;
+}
+
+.toad_field .toad_upload_input {
+  width: 100%;
+  max-width: 500px;
+  padding-right: 80px;
+  position: relative;
+}
+
+.toad_field .toad_upload_input input {
+  width: 100%;
+}
+
+.toad_field .toad_upload_input a {
+  width: 70px;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.toad_field textarea.toad_field_textarea {
+  min-height: 150px;
+}
+
+.toad_field input.autowidth {
+  width: auto;
+  min-width: 0;
+}
+
+.ashu_file_preview {
+  width: 100%;
+}
+
+.ashu_file_preview img {
+  width: auto;
+  max-height: 200px;
+}
+
+.toad_field input[type=radio].toad_field_radio,
+.toad_field input[type=checkbox].toad_field_checkbox {
+  width: 16px;
+  height: 16px;
+}
+
+/* gallery */
+.gallery_container {
+  background: #dddddd;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 10px;
+  display: block;
+}
+
+.multiple_item .gallery_container {
+  margin-bottom: 10px;
+}
+
+.toad_field .gallery_view {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.toad_field .gallery_view .wc-metabox-sortable-placeholder,
+.toad_field .gallery_view .image {
+  display: block;
+  width: 20%;
+  float: left;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+  position: relative;
+}
+
+.toad_field .gallery_view .wc-metabox-sortable-placeholder {
+  border: 1px dashed #eeeeee;
+}
+
+.taxonomy_add_page .toad_field .gallery_view .image {
+  width: 50%;
+}
+
+#side-sortables .toad_field .gallery_view .image {
+  width: 100%;
+}
+
+.toad_field .gallery_view .image img {
+  max-width: 100%;
+  max-height: 150px;
+  width: auto;
+  height: auto;
+  border: 1px solid #ccc;
+}
+
+.taxonomy_add_page {
+  margin-bottom: 20px;
+}
+
+.form-table tr.toad_feild_wrap td {
+  padding: 15px 0;
+}
+
+#footer_about,
+#foote_contact {
+  min-height: 200px;
+}
+
+/* tabs */
+ul.nav-tabs {
+  list-style: none;
+  border-bottom: 1px solid #ddd;
+  margin: 0;
+  padding: 0;
+}
+
+ul.nav-tabs:before,
+ul.nav-tabs:after {
+  display: table;
+  content: " ";
+}
+
+ul.nav-tabs:after {
+  clear: both;
+}
+
+ul.nav-tabs li {
+  position: relative;
+  display: block;
+  float: left;
+  margin-bottom: -2px;
+}
+
+ul.nav-tabs li a {
+  cursor: pointer;
+  position: relative;
+  display: block;
+  padding: 10px 30px;
+  margin-right: 2px;
+  border-radius: 4px 4px 0 0;
+  text-decoration: none;
+  font-size: 14px;
+  outline: none;
+}
+
+ul.nav-tabs li a:focus {
+  box-shadow: none;
+}
+
+ul.nav-tabs li a:hover {
+  background: #eee;
+}
+
+ul.nav-tabs li.ui-tabs-active a,
+ul.nav-tabs li.ui-tabs-active a:focus,
+ul.nav-tabs li.ui-tabs-active a:hover {
+  color: #000;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-bottom-color: transparent;
+  outline: none;
+}
+
+.field_groups {
+  overflow: hidden;
+}
+
+.field_groups.tab-pane {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-top: none;
+  padding: 0 20px 20px 20px;
+}
+
+
+.inline-edit-row .toad_field {
+  margin-top: 10px;
+  padding: 0 .5em;
+  width: 40.1%;
+}
+
+.inline-edit-row .toad_field .toad_field_label {
+  font-style: italic;
+  width: 6em;
+  font-weight: normal;
+  font-size: 12px;
+}
+
+.inline-edit-row .toad_field .toad_field_area {
+  padding-left: 6em;
+  font-size: 12px;
+}
+
+
+.scroll-table {
+  display: block;
+  overflow: scroll;
+}
+
+/*ç›¸å†Œä¸Šä¼ */
+.toad-imgs-table {}
+
+.toad-imgs-table tr {}
+
+.toad-imgs-table tr td {
+  padding: 10px;
+}
+
+.toad-imgs-table form input[name="upload_images[]"] {
+  border: 0px;
+}
+
+.toad-imgs-table .btn_upload_images {
+  border: 1px solid #2d2a2a;
+  height: 40px;
+  line-height: 38px;
+}
+
+.toad-imgs-table .form-container {}
+
+
+.toad-show-imgs {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.toad-show-imgs li {
+  flex-direction: row;
+}
+
+.toad-show-imgs li .delete_local_img {
+  display: block;
+  text-align: center;
+}
+
+.toad-show-imgs .store-albums {
+  flex-direction: row;
+  width: 100px;
+  margin: 5px;
+  border: 1px solid #eaeaea;
+}
+
+.toad-show-imgs .store-albums.active {
+
+  border: 1px solid red;
+}
+
+.toad-show-imgs .store-albums:hover {
+
+  border: 1px solid red;
+  cursor: pointer;
+}
+
+#tab_store_albums {
+  display: flex;
+  flex-direction: column;
+  padding: 0px;
+}
+
+#tab_store_albums .upload_submit {
+  padding: 5px;
+}
+
+#tab_store_albums .upload_submit:hover {
+  cursor: pointer;
+}
+
+#tab_store_albums div {
+  padding: 10px;
+}
+
+#tab_store_albums div:nth-child(even) {
+  background: #fdfdfd;
+  border-top: 2px solid #d8d8d8;
+}
+
+
+#tab_store_comments {}
+
+#tab_store_comments .comments-div {}
+
+.scroll-table {
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.scroll-table tr {}
+
+.scroll-table tr th {
+  border: 1px solid #efefef;
+  min-width: 80px;
+  text-align: center;
+  font-size: 10px;
+}
+
+.scroll-table tr td {
+  border: 1px solid #efefef;
+  font-size: 10px;
+  text-align: center;
+}
+
+.scroll-table tr td input[type="text"] {
+  border: 0px;
+  text-align: center;
+}
+
+.scroll-table tr td input[type="radio"] {}
+
+@media screen and (max-width: 782px) {
+  .toad_field .toad_field_label {
+    width: 100%;
+  }
+
+  .toad_field .toad_field_area {
+    width: 100%;
+    padding-left: 0;
+  }
+
+  .toad_field input[type=radio]:checked:before {
+    margin: 3px;
+  }
+
+  .toad_field input[type=checkbox]:checked:before {
+    width: 16px;
+    height: 16px;
+    text-align: center;
+    font-size: 16px;
+    line-height: 16px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .toad_field .gallery_view .image {
+    width: 33.333%;
+  }
+
+
+}
+
+.tips {
+  color: red;
+  font-weight: 600;
+  margin: 0 5px;
+}
+
+.toad_pagination_div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toad_pagination {
+  display: flex;
+}
+
+.toad_pagination li {
+  min-width: 20px;
+  text-align: center;
+  padding: 10px;
+}
+
+.toad_pagination li a {}
+
+.toad_pagination li a:hover {
+  cursor: pointer;
+}
+
+.toad_pagination li a.active {
+  color: red;
+}
+
+@media screen and (max-width: 480px) {
+  .toad_field .gallery_view .image {
+    width: 50%;
+  }
+}
+
+.toad_file_preview {
+
+  max-width: 200px;
+}
+
+
+#wpadminbar .oxy-toolbar-item .ab-item {
+  display: flex;
+  align-items: center;
+}
+
+#wpadminbar .oxy-toolbar-item img {
+  height: 13px;
+  padding-right: 6px;
+}
+
+.oxy-toolbar-item ul {
+  max-height: 400px;
+  overflow-y: scroll;
+}
+
+.oxygen-color-picker-color .wp-picker-container .wp-color-result.button {
+  min-height: auto;
+}
+
+.ab-empty-item {
+  display: flex;
+}
